@@ -1,0 +1,20 @@
+# Format: <profile>|<owner/repo>|<skill-name>|<purpose>
+# Profiles: core, backend, fullstack, frontend, science, research
+
+# --- Core Engineering & Workflow (All Projects) ---
+core|obra/superpowers|systematic-debugging|Root-cause hypothesis debugging before code edits
+core|obra/superpowers|writing-plans|Atomic task breakdown and implementation planning
+core|obra/superpowers|test-driven-development|Red-green-refactor test discipline
+core|mattpocock/skills|improve-codebase-architecture|Module boundary and deep-module architecture audit
+core|netresearch/context7-skill|context7|Version-accurate library documentation lookup
+
+# --- Frontend & UI/UX (Fullstack / Web Projects) ---
+fullstack|nextlevelbuilder/ui-ux-pro-max-skill|ui-ux-pro-max|Design system tokens, typography, and layout hierarchy
+fullstack|pbakaus/impeccable|impeccable|Anti-AI-slop visual refinement and accessibility review
+
+# --- Scientific & Data Research (Academic / ML Projects) ---
+science|K-Dense-AI/scientific-agent-skills|scientific-writing|Structured academic paper and methodology drafting
+science|K-Dense-AI/scientific-agent-skills|statistical-analysis|Reproducible statistical testing and effect-size reporting
+
+# --- Web & Market Research ---
+research|mvanhorn/last30days-skill|last30days|Recent community signal synthesis across developer forums
