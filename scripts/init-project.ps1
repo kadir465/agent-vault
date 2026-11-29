@@ -112,8 +112,14 @@ if ($InstallExternal) {
                         $ExtSkillName = $Parts[2].Trim()
 
                         if ($Profile -eq "all" -or $SkillProfile -eq "core" -or $SkillProfile -eq $Profile) {
-                            Write-Host "  [RUN]  npx skills add $Repo --skill $ExtSkillName -y" -ForegroundColor Gray
-                            npx skills add $Repo --skill $ExtSkillName -y
+                            if ($ExtSkillName -eq "*") {
+                                Write-Host "  [RUN]  npx skills add $Repo -y" -ForegroundColor Gray
+                                npx skills add $Repo -y
+                            }
+                            else {
+                                Write-Host "  [RUN]  npx skills add $Repo --skill $ExtSkillName -y" -ForegroundColor Gray
+                                npx skills add $Repo --skill $ExtSkillName -y
+                            }
                         }
                     }
                 }

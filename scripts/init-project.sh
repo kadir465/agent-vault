@@ -114,8 +114,13 @@ if [[ "$INSTALL_EXTERNAL" == true ]]; then
                 ext_skill_name="$(echo "$ext_skill_name" | xargs)"
 
                 if [[ "$PROFILE" == "all" || "$skill_profile" == "core" || "$skill_profile" == "$PROFILE" ]]; then
-                    echo "  [RUN]  npx skills add $repo --skill $ext_skill_name -y"
-                    npx skills add "$repo" --skill "$ext_skill_name" -y
+                    if [[ "$ext_skill_name" == "*" ]]; then
+                        echo "  [RUN]  npx skills add $repo -y"
+                        npx skills add "$repo" -y
+                    else
+                        echo "  [RUN]  npx skills add $repo --skill $ext_skill_name -y"
+                        npx skills add "$repo" --skill "$ext_skill_name" -y
+                    fi
                 fi
             done < "$EXTERNAL_REGISTRY"
         )

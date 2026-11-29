@@ -1,20 +1,30 @@
-# Format: <profile>|<owner/repo>|<skill-name>|<purpose>
-# Profiles: core, backend, fullstack, frontend, science, research
+# Format: <profile>|<owner/repo>|<skill-name-or-*>|<purpose>
+# Profiles: core, backend, fullstack, science, research
+# Note: Use '*' in the 3rd column to install the default/root skill of a repository.
 
-# --- Core Engineering & Workflow (All Projects) ---
+# --- Core Engineering, Token Optimization & Discovery (All Projects) ---
 core|obra/superpowers|systematic-debugging|Root-cause hypothesis debugging before code edits
 core|obra/superpowers|writing-plans|Atomic task breakdown and implementation planning
 core|obra/superpowers|test-driven-development|Red-green-refactor test discipline
+core|DietrichGebert/ponytail|ponytail|The 7-rung YAGNI simplicity ladder (anti-bloat senior dev rules)
 core|mattpocock/skills|improve-codebase-architecture|Module boundary and deep-module architecture audit
 core|netresearch/context7-skill|context7|Version-accurate library documentation lookup
+core|Graphify-Labs/graphify|graphify|AST knowledge-graph codebase navigation (cuts read tokens by 70-90%)
+core|JuliusBrussee/caveman|*|Terse high-signal agent output mode (cuts response tokens by 60-75%)
+core|vercel-labs/skills|find-skills|Interactive agent skill discovery and registry search
 
 # --- Frontend & UI/UX (Fullstack / Web Projects) ---
 fullstack|nextlevelbuilder/ui-ux-pro-max-skill|ui-ux-pro-max|Design system tokens, typography, and layout hierarchy
 fullstack|pbakaus/impeccable|impeccable|Anti-AI-slop visual refinement and accessibility review
 
-# --- Scientific & Data Research (Academic / ML Projects) ---
+# --- Scientific, ML & Data Research (K-Dense Original Skills) ---
 science|K-Dense-AI/scientific-agent-skills|scientific-writing|Structured academic paper and methodology drafting
 science|K-Dense-AI/scientific-agent-skills|statistical-analysis|Reproducible statistical testing and effect-size reporting
+science|K-Dense-AI/scientific-agent-skills|scientific-visualization|Publication-grade Matplotlib, Seaborn, and Plotly figures
+science|K-Dense-AI/scientific-agent-skills|scientific-schematics|Structured scientific and architectural vector diagrams
+science|K-Dense-AI/scientific-agent-skills|literature-review|Systematic PRISMA literature reviews and evidence synthesis
+science|K-Dense-AI/scientific-agent-skills|paper-lookup|Direct search across arXiv, PubMed, OpenAlex, and Semantic Scholar
+science|K-Dense-AI/scientific-agent-skills|peer-review|Rigorous methodological and statistical peer review
 
 # --- Web & Market Research ---
 research|mvanhorn/last30days-skill|last30days|Recent community signal synthesis across developer forums
