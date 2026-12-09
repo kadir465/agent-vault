@@ -3,11 +3,9 @@
 # Note: Use '*' in the 3rd column to install the default/root skill of a repository.
 
 # --- Core Engineering, Token Optimization & Discovery (All Projects) ---
-core|obra/superpowers|systematic-debugging|Root-cause hypothesis debugging before code edits
-core|obra/superpowers|writing-plans|Atomic task breakdown and implementation planning
-core|obra/superpowers|test-driven-development|Red-green-refactor test discipline
+core|obra/superpowers|*|Full Superpowers suite (brainstorming, planning, TDD, debugging, code review, verification)
+core|mattpocock/skills|*|Full Matt Pocock engineering suite (code-review, grill-me, research, codebase-design, domain-modeling)
 core|DietrichGebert/ponytail|ponytail|The 7-rung YAGNI simplicity ladder (anti-bloat senior dev rules)
-core|mattpocock/skills|improve-codebase-architecture|Module boundary and deep-module architecture audit
 core|netresearch/context7-skill|context7|Version-accurate library documentation lookup
 core|Graphify-Labs/graphify|graphify|AST knowledge-graph codebase navigation (cuts read tokens by 70-90%)
 core|JuliusBrussee/caveman|*|Terse high-signal agent output mode (cuts response tokens by 60-75%)
